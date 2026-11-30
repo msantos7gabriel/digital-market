@@ -37,7 +37,7 @@
     <section class="content-area">
       <div class="section-header">
         <h1>Seus Clientes</h1>
-        <button class="btn-add">Adicionar Cliente</button>
+        <button type="button" class="btn-add">Adicionar Cliente</button>
       </div>
 
       <div class="clients-grid">
@@ -103,4 +103,26 @@
 
         <!-- Card 6 -->
         <div class="client-card">
-          <div class="client-info">
+          <div class="client-info"></div>
+        </div>
+      </div>
+
+      <!-- Pop-up nativo isolado -->
+      <dialog id="popupCliente" style="padding: 24px; border: none; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.25); margin: auto; background: #fff;">
+        <h3 style="margin-bottom: 14px; color: #222; font-size: 18px;">Novo Cliente</h3>
+        <div style="display: flex; flex-direction: column; gap: 10px; width: 320px;">
+          <input type="text" id="nomeCliente" placeholder="Nome do cliente" style="padding: 10px; border: 1px solid #ced4da; border-radius: 6px; font-size: 14px;">
+          <input type="text" id="telCliente" placeholder="Telefone" style="padding: 10px; border: 1px solid #ced4da; border-radius: 6px; font-size: 14px;">
+          <textarea id="descCliente" placeholder="Descrição do cliente" rows="3" style="padding: 10px; border: 1px solid #ced4da; border-radius: 6px; font-size: 14px; resize: none;"></textarea>
+          <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px;">
+            <button type="button" id="btnFecharPopup" style="padding: 9px 16px; background: #e9ecef; color: #333; border: none; border-radius: 6px; cursor: pointer; font-weight: 500;">Cancelar</button>
+            <button type="button" id="btnSalvarCliente" style="padding: 9px 16px; background: #3b5bdb; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-weight: 500;">Salvar</button>
+          </div>
+        </div>
+      </dialog>
+    </section>
+  </main>
+
+  <script src="../js/clientes.js"></script>
+</body>
+</html>
