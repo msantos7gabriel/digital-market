@@ -10,27 +10,18 @@
   <!-- Conteúdo Principal -->
   <main class="main-wrapper">
     <!-- Barra Superior -->
-    <header class="topbar">
-      <span class="client-count">Clientes: 30</span>
+    <header class="system-header">
+    <button class="header-back" data-back="catalogo">Tela inicial</button>
 
-      <div class="search-group">
-        <div class="search-box">
-          <input type="text" placeholder="Buscar Cliente">
-          <i class="fa-solid fa-magnifying-glass"></i>
-        </div>
-        <button class="filter-btn" title="Filtrar">
-          <i class="fa-solid fa-filter"></i>
-        </button>
-      </div>
+    <div class="header-search">
+        <input id="header-search" type="text" placeholder="Buscar categorias ou produtos" autocomplete="off">
+        <div id="search-suggestions" class="search-suggestions"></div>
+    </div>
 
-      <div class="topbar-actions">
-        <div class="icon-circle" title="Perfil">
-          <i class="fa-solid fa-user"></i>
-        </div>
-        <div class="icon-circle" title="Notificações">
-          <i class="fa-regular fa-bell"></i>
-        </div>
-      </div>
+    <div class="header-actions">
+        <button>⚑</button>
+        <button>G</button>
+    </div>
     </header>
 
     <!-- Lista de Clientes -->
@@ -101,10 +92,6 @@
           <div class="card-arrow"><i class="fa-solid fa-chevron-right"></i></div>
         </div>
 
-        <!-- Card 6 -->
-        <div class="client-card">
-          <div class="client-info"></div>
-        </div>
       </div>
 
       <!-- Pop-up nativo isolado -->
