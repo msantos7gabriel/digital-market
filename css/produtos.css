@@ -102,3 +102,22 @@
   font-size: 10px;
   font-weight: 500;
 }
+
+.sale-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 12px;
+}
+
+.sale-item p {
+  margin: 5px 0;
+}
+
+.sale-item p:last-child {
+  color: #16804a;
+  font-weight: 600;
+}
+
+.sale-item:last-child {
+  border-bottom: none;
+}
