@@ -1,16 +1,10 @@
 # Projeto
 
 ## Integrantes
-
-Adicione seu nome na lista abaixo:
-
 - Nome: Geovane Neves
 - Nome: Higor Castro
 - Nome: Enzo Dias
 - Nome: Gabriel Montalvão
-
-## Sobre o projeto
-
 
 
 ## Tecnologias utilizadas
